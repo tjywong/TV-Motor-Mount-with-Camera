@@ -3,3 +3,5 @@ Human-Detector/input_video.mp4
 Human-Detector/output_video.mp4
 .venv/
 __pycache__/
+.cache/
+.DS_Store

@@ -1,0 +1,6 @@
+name: Scissor Motors
+description: Bench test for the TV-mount scissor-lift steppers (two TMC2209 drivers, STEP/DIR) with live positions, jog buttons and a command console
+icon: ⚙️
+ports: []
+bricks:
+- arduino:web_ui: {}
